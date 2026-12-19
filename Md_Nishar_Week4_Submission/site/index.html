@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio page of Md Nishar, an aspiring web developer.">
+  <title>Md Nishar | Portfolio</title>
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Md Nishar</h1>
+    <p>Aspiring Web Developer</p>
+    <button type="button" id="theme-toggle" class="btn btn-small theme-btn" aria-pressed="false">Dark Mode</button>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- About section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about">
+        <img src="images/profile.png" alt="Profile avatar of Md Nishar">
+        <p>
+          Hello! I'm Nishar, a student learning front-end web development. I enjoy turning
+          ideas into clean, accessible web pages. This portfolio is my first project, built
+          with HTML, styled with CSS and made interactive with JavaScript as part of a web development internship.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills list -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Basic JavaScript</li>
+        <li>Git &amp; GitHub</li>
+        <li>VS Code</li>
+        <li>Responsive Design</li>
+      </ul>
+    </section>
+
+    <!-- Projects section with 3 cards -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article>
+          <img src="images/project-blog.png" alt="Green graphic showing a personal blog layout">
+          <div class="card-body">
+            <h3>Personal Blog</h3>
+            <p>A simple blog layout with posts, headings and an about page.</p>
+            <a class="btn btn-small" href="#projects">View Project</a>
+          </div>
+        </article>
+        <article>
+          <img src="images/project-recipe.png" alt="Orange graphic showing a recipe website layout">
+          <div class="card-body">
+            <h3>Recipe Website</h3>
+            <p>A page of favourite recipes with ingredient lists and steps.</p>
+            <a class="btn btn-small" href="#projects">View Project</a>
+          </div>
+        </article>
+        <article>
+          <img src="images/project-gallery.png" alt="Purple graphic showing a photo gallery grid">
+          <div class="card-body">
+            <h3>Photo Gallery</h3>
+            <p>A grid-based gallery showcasing travel photographs.</p>
+            <a class="btn btn-small" href="#projects">View Project</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact form -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" action="#" method="post" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <p id="email-error" class="error" role="alert"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p id="form-success" class="success" role="status"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Md Nishar. Built with HTML, CSS and JavaScript. <a href="#top">Back to top</a></p>
+  </footer>
+
+  <!-- Back to top button (shown by script.js when the page is scrolled down) -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

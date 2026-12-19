@@ -1,0 +1,400 @@
+/* ============================================
+   style.css - Md Nishar portfolio (Week 2)
+   ============================================ */
+
+/* ---------- Colour scheme and spacing variables ---------- */
+:root {
+  --navy: #1f2a44;
+  --heading: #1f2a44;
+  --blue: #3d5afe;
+  --blue-dark: #2c43c4;
+  --light-blue: #e8edff;
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --text: #222831;
+  --muted: #5b6475;
+  --border: #dfe4f1;
+  --space: 24px;
+  --radius: 12px;
+}
+
+/* ---------- Reset and base ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  transition: background 0.3s, color 0.3s;
+  font-family: 'Poppins', Arial, sans-serif;   /* Google Font */
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--bg);
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ---------- Header and navigation ---------- */
+header {
+  background: linear-gradient(135deg, var(--navy), #33427a);
+  color: #fff;
+  padding: 40px var(--space) 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+header p {
+  color: #c8d0e6;
+  margin-top: 4px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px 0;
+}
+
+nav a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 30px;
+  transition: background 0.3s, color 0.3s, transform 0.3s;
+}
+
+/* Hover effect on navigation links */
+nav a:hover {
+  background: #fff;
+  color: var(--navy);
+  transform: translateY(-2px);
+}
+
+/* ---------- Layout ---------- */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: var(--space);
+}
+
+section {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 32px;
+  margin-bottom: var(--space);
+  box-shadow: 0 2px 10px rgba(31, 42, 68, 0.08);
+}
+
+h2 {
+  color: var(--heading);
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 3px solid var(--light-blue);
+}
+
+/* ---------- About ---------- */
+.about {
+  display: flex;
+  gap: var(--space);
+  align-items: center;
+}
+
+.about img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid var(--light-blue);
+}
+
+/* ---------- Skills ---------- */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+}
+
+.skills-list li {
+  background: var(--light-blue);
+  color: var(--heading);
+  padding: 6px 18px;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: background 0.3s, color 0.3s;
+}
+
+.skills-list li:hover {
+  background: var(--blue);
+  color: #fff;
+}
+
+/* ---------- Projects: CSS Grid, 3 columns on laptop ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+article {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--card);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect on project cards */
+article:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(31, 42, 68, 0.15);
+}
+
+article img {
+  display: block;
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 18px;
+}
+
+article h3 {
+  color: var(--heading);
+  margin-bottom: 6px;
+}
+
+article p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+/* ---------- Buttons and links ---------- */
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-small {
+  padding: 8px 20px;
+  font-size: 0.9rem;
+}
+
+/* Hover effect on buttons */
+.btn:hover {
+  background: var(--blue-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(61, 90, 254, 0.35);
+}
+
+/* ---------- Contact form ---------- */
+label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: 600;
+  color: var(--heading);
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  background: var(--card);
+  color: var(--text);
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(61, 90, 254, 0.2);
+}
+
+form .btn {
+  margin-top: 20px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 28px var(--space);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Hover effect on footer link */
+footer a:hover {
+  color: var(--blue-dark);
+  text-decoration: underline;
+}
+
+/* ---------- JavaScript features (Week 3) ---------- */
+
+/* Dark mode: script.js adds the class "dark" to <body> */
+body.dark {
+  --bg: #12161f;
+  --card: #1b2130;
+  --text: #e8ebf3;
+  --muted: #a9b2c7;
+  --border: #2f394f;
+  --light-blue: #27324d;
+  --heading: #dbe3ff;
+  --blue: #5c75ff;
+  --blue-dark: #7a8fff;
+}
+
+.theme-btn {
+  margin-top: 14px;
+  background: transparent;
+  border: 2px solid #fff;
+}
+
+.theme-btn:hover {
+  background: #fff;
+  color: var(--navy);
+  box-shadow: none;
+}
+
+/* Form messages */
+.error {
+  color: #d32f2f;
+  font-size: 0.9rem;
+  font-weight: 500;
+  min-height: 1.4em;
+  margin-top: 4px;
+}
+
+body.dark .error {
+  color: #ff8a80;
+}
+
+.success {
+  color: #2e7d32;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+body.dark .success {
+  color: #81c784;
+}
+
+input.invalid {
+  border-color: #d32f2f;
+  box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.18);
+}
+
+/* Back to top button: hidden until the page is scrolled down */
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #fff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s, transform 0.3s, background 0.3s;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.back-to-top:hover {
+  background: var(--blue-dark);
+  transform: translateY(-3px);
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- Phone: cards one below the other ---------- */
+@media (max-width: 700px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  section {
+    padding: 22px 18px;
+  }
+
+  header h1 {
+    font-size: 1.9rem;
+  }
+
+  nav a {
+    padding: 8px 14px;
+  }
+
+  form .btn {
+    width: 100%;
+  }
+}
+
+/* ---------- Small phones (e.g. iPhone SE): keep nav on one line ---------- */
+@media (max-width: 400px) {
+  nav ul {
+    gap: 2px;
+  }
+
+  nav a {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+}
